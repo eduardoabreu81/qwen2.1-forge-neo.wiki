@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/qwen2.1-forge-neo/releases).
 
+## v0.5.1 - Off reForge's Verified List
+
+- **Off reForge's list of verified scripts** - the extension no longer adds itself to it, so reForge decides which scripts it has verified. reForge's notice about scripts not verified with a model family may name this extension again
+
 ## v0.5.0 - Transparency On reForge
 
 - **Transparent background on reForge** - the same checkbox as on Forge Neo, with the wording added and the stray specks cleared
